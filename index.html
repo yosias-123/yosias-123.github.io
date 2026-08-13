@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Yosias Samallani | Backend Developer &amp; AI</title>
+  <meta name="description" content="Portafolio profesional de José Yosias Samallani, estudiante de Ingeniería de Software con IA y desarrollador Backend Junior." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="José Yosias Samallani | Backend Developer & AI" />
+  <meta property="og:description" content="Portafolio profesional de José Yosias Samallani, estudiante de Ingeniería de Software con IA y desarrollador Backend Junior." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yosias123.github.io/" />
+  <meta property="og:image" content="assets/images/og-cover.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="#hero" class="nav-logo" aria-label="Inicio">
+        <span class="logo-bracket">&lt;</span>JYS<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">Sobre mí</a></li>
+        <li><a href="#skills" class="nav-link">Habilidades</a></li>
+        <li><a href="#projects" class="nav-link">Proyectos</a></li>
+        <li><a href="#education" class="nav-link">Formación</a></li>
+        <li><a href="#objective" class="nav-link">Objetivo</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-container">
+
+        <div class="hero-text reveal">
+          <p class="eyebrow">// backend developer junior</p>
+          <h1 class="hero-title">
+            José Yosias<br />
+            Samallani S.
+          </h1>
+          <p class="hero-subtitle">
+            Estudiante de Ingeniería de Software con Inteligencia Artificial (SENATI)
+            orientado al desarrollo backend, diseño de bases de datos y
+            construcción de soluciones escalables.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+            <a href="#contact" class="btn btn-outline">Contactarme</a>
+          </div>
+
+          <div class="hero-social" aria-label="Redes profesionales">
+            <a href="https://github.com/yosias123" target="_blank" rel="noopener noreferrer" aria-label="GitHub de José Yosias" class="social-link">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.15 0 1.56-.01 2.81-.01 3.19 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/yosias-samallani-sisniegas-50a040337" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de José Yosias" class="social-link">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.11 20.45H3.56V9h3.55v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-terminal reveal" role="img" aria-label="Terminal simulado mostrando datos de perfil de José Yosias">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="terminal-title">yosias@senati:~</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <p><span class="prompt">$</span> whoami</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Bajar a la siguiente sección">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-eyebrow">01 · Sobre mí</p>
+        <h2 class="section-title">De la lógica del backend a la IA aplicada</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Soy estudiante de Ingeniería de Software con Inteligencia Artificial en
+              <strong>SENATI</strong>, actualmente cursando el 6.º ciclo. Mi enfoque está en el
+              <strong>desarrollo backend</strong>, el <strong>diseño de bases de datos</strong> y la
+              construcción de soluciones de software escalables y mantenibles.
+            </p>
+            <p>
+              He trabajado con <strong>PHP, Python, MySQL y Docker</strong> en proyectos académicos
+              y prácticos, aplicando arquitecturas MVC, control de versiones con Git/GitHub y
+              metodologías ágiles como Scrum y XP. Me interesa especialmente todo lo relacionado
+              con <strong>APIs, automatización de procesos e Inteligencia Artificial</strong>, un
+              camino que estoy construyendo paso a paso mientras sigo aprendiendo.
+            </p>
+          </div>
+
+          <dl class="about-facts reveal">
+            <div class="fact">
+              <dt>Ubicación</dt>
+              <dd>Lima, Perú</dd>
+            </div>
+            <div class="fact">
+              <dt>Formación</dt>
+              <dd>Ing. de Software con IA — SENATI</dd>
+            </div>
+            <div class="fact">
+              <dt>Ciclo actual</dt>
+              <dd>6.º ciclo (2024–2026)</dd>
+            </div>
+            <div class="fact">
+              <dt>Enfoque</dt>
+              <dd>Backend · Bases de datos · IA</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-eyebrow">02 · Habilidades</p>
+        <h2 class="section-title">Stack técnico y competencias</h2>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◈</span> Backend</h3>
+            <ul class="tag-list">
+              <li class="tag">PHP</li>
+              <li class="tag">Python</li>
+              <li class="tag">MVC</li>
+              <li class="tag">CRUD</li>
+              <li class="tag">Desarrollo Backend</li>
+              <li class="tag">Bases de Datos</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◈</span> Bases de datos</h3>
+            <ul class="tag-list">
+              <li class="tag">MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◈</span> Herramientas</h3>
+            <ul class="tag-list">
+              <li class="tag">Docker</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">HTML</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◈</span> Metodologías</h3>
+            <ul class="tag-list">
+              <li class="tag">Scrum</li>
+              <li class="tag">XP</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card-future reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◇</span> En camino</h3>
+            <ul class="tag-list">
+              <li class="tag tag-future">Inteligencia Artificial</li>
+              <li class="tag tag-future">Machine Learning</li>
+              <li class="tag tag-future">APIs</li>
+              <li class="tag tag-future">RAG</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title"><span class="skill-icon" aria-hidden="true">◈</span> Habilidades profesionales</h3>
+            <ul class="tag-list">
+              <li class="tag">Trabajo colaborativo</li>
+              <li class="tag">Comunicación efectiva</li>
+              <li class="tag">Pensamiento analítico</li>
+              <li class="tag">Resolución de problemas</li>
+              <li class="tag">Proactividad</li>
+              <li class="tag">Adaptabilidad</li>
+              <li class="tag">Toma de decisiones</li>
+              <li class="tag">Aprendizaje continuo</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROYECTOS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-eyebrow">03 · Proyectos</p>
+        <h2 class="section-title">Trabajo realizado</h2>
+
+        <div class="projects-grid">
+
+          <!-- URBANY -->
+          <article class="project-card reveal">
+            <header class="project-header">
+              <span class="status-dot status-done" aria-hidden="true"></span>
+              <div>
+                <h3 class="project-name">URBANY CRM Inmobiliario</h3>
+                <p class="project-meta">Desarrollador Backend · 2025</p>
+              </div>
+            </header>
+
+            <p class="project-desc">
+              Sistema CRM orientado a la gestión inmobiliaria, con arquitectura MVC en PHP y MySQL.
+            </p>
+
+            <table class="project-schema">
+              <caption class="sr-only">Detalle técnico de URBANY CRM Inmobiliario</caption>
+              <tbody>
+                <tr><th scope="row">stack</th><td>PHP · MySQL · MVC</td></tr>
+                <tr><th scope="row">auth</th><td>Autenticación segura y gestión de roles</td></tr>
+                <tr><th scope="row">schema</th><td>Usuarios, propiedades, equipos, leads</td></tr>
+                <tr><th scope="row">módulos</th><td>CRUD completos</td></tr>
+                <tr><th scope="row">reportes</th><td>Exportación a PDF y Excel</td></tr>
+              </tbody>
+            </table>
+
+            <div class="project-actions">
+              <span class="btn btn-ghost btn-disabled" aria-disabled="true">Demo no disponible</span>
+              <span class="btn btn-ghost btn-disabled" aria-disabled="true">Próximamente en GitHub</span>
+            </div>
+          </article>
+
+          <!-- Duolingo-like -->
+          <article class="project-card reveal">
+            <header class="project-header">
+              <span class="status-dot status-done" aria-hidden="true"></span>
+              <div>
+                <h3 class="project-name">Sistema de Puntuación Tipo Duolingo</h3>
+                <p class="project-meta">Desarrollador Backend · 2025</p>
+              </div>
+            </header>
+
+            <p class="project-desc">
+              Sistema de puntuación y seguimiento de actividades inspirado en modelos de gamificación.
+            </p>
+
+            <table class="project-schema">
+              <caption class="sr-only">Detalle técnico del Sistema de Puntuación</caption>
+              <tbody>
+                <tr><th scope="row">lógica</th><td>Puntuación y ranking por periodos</td></tr>
+                <tr><th scope="row">gestión</th><td>Usuarios, equipos y actividades</td></tr>
+                <tr><th scope="row">validación</th><td>Validación de datos de entrada</td></tr>
+                <tr><th scope="row">cálculo</th><td>Optimización de cálculos acumulativos</td></tr>
+                <tr><th scope="row">salida</th><td>Reportes e indicadores automáticos</td></tr>
+              </tbody>
+            </table>
+
+            <div class="project-actions">
+              <span class="btn btn-ghost btn-disabled" aria-disabled="true">Demo no disponible</span>
+              <span class="btn btn-ghost btn-disabled" aria-disabled="true">Próximamente en GitHub</span>
+            </div>
+          </article>
+
+          <!-- Futuros -->
+          <article class="project-card project-card-future reveal">
+            <header class="project-header">
+              <span class="status-dot status-future" aria-hidden="true"></span>
+              <div>
+                <h3 class="project-name">AI Customer Assistant</h3>
+                <p class="project-meta">En desarrollo</p>
+              </div>
+            </header>
+            <p class="project-desc">
+              Aplicación orientada a la automatización de atención al cliente mediante Inteligencia Artificial.
+            </p>
+            <p class="project-future-tag">Próximamente</p>
+          </article>
+
+          <article class="project-card project-card-future reveal">
+            <header class="project-header">
+              <span class="status-dot status-future" aria-hidden="true"></span>
+              <div>
+                <h3 class="project-name">AI Document RAG</h3>
+                <p class="project-meta">En desarrollo</p>
+              </div>
+            </header>
+            <p class="project-desc">
+              Sistema de consulta inteligente de documentos utilizando técnicas de Retrieval-Augmented Generation.
+            </p>
+            <p class="project-future-tag">Próximamente</p>
+          </article>
+
+          <article class="project-card project-card-future reveal">
+            <header class="project-header">
+              <span class="status-dot status-future" aria-hidden="true"></span>
+              <div>
+                <h3 class="project-name">AI CRM</h3>
+                <p class="project-meta">En desarrollo</p>
+              </div>
+            </header>
+            <p class="project-desc">
+              CRM con funcionalidades de Inteligencia Artificial para gestión y análisis de clientes.
+            </p>
+            <p class="project-future-tag">Próximamente</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FORMACIÓN + CURSOS ===== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <p class="section-eyebrow">04 · Formación</p>
+        <h2 class="section-title">Formación académica y cursos</h2>
+
+        <div class="education-layout">
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <span class="timeline-year">2024–2026</span>
+              <h3 class="timeline-title">Ingeniería de Software con Inteligencia Artificial</h3>
+              <p class="timeline-sub">SENATI · 6.º ciclo actualmente</p>
+            </div>
+          </div>
+
+          <div class="courses reveal">
+            <h3 class="courses-title">Cursos complementarios</h3>
+            <div class="courses-year">
+              <span class="courses-year-label">2024</span>
+              <ul class="courses-list">
+                <li>Desarrollo Personal y Taller de Liderazgo</li>
+                <li>Seguridad e Higiene Industrial</li>
+              </ul>
+            </div>
+            <div class="courses-year">
+              <span class="courses-year-label">2025</span>
+              <ul class="courses-list">
+                <li>Técnicas de la Comunicación</li>
+                <li>Desarrollo Humano</li>
+              </ul>
+            </div>
+            <div class="courses-year">
+              <span class="courses-year-label">2026</span>
+              <ul class="courses-list">
+                <li>Calidad Total</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="languages reveal" id="languages">
+          <h3 class="courses-title">Idiomas</h3>
+          <div class="lang-bars">
+            <div class="lang-bar">
+              <div class="lang-bar-head">
+                <span>Español</span><span>Nativo</span>
+              </div>
+              <div class="lang-track"><div class="lang-fill" style="width:100%"></div></div>
+            </div>
+            <div class="lang-bar">
+              <div class="lang-bar-head">
+                <span>Inglés</span><span>A2</span>
+              </div>
+              <div class="lang-track"><div class="lang-fill" style="width:30%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OBJETIVO PROFESIONAL ===== -->
+    <section class="section" id="objective">
+      <div class="container">
+        <p class="section-eyebrow">05 · Objetivo</p>
+        <h2 class="section-title">Objetivo profesional</h2>
+        <p class="objective-text reveal">
+          Consolidarme como desarrollador backend, profundizando en diseño de bases de datos,
+          arquitectura de software y buenas prácticas de desarrollo, mientras avanzo de forma
+          progresiva hacia la aplicación de Inteligencia Artificial en soluciones reales:
+          automatización de procesos, sistemas de consulta inteligente y asistentes basados en IA.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-eyebrow">06 · Contacto</p>
+        <h2 class="section-title">Conversemos</h2>
+        <p class="contact-lead">
+          ¿Tienes una oportunidad, un proyecto o simplemente quieres conversar sobre backend e IA?
+          Escríbeme por cualquiera de estos medios.
+        </p>
+
+        <div class="contact-grid reveal">
+          <a class="contact-card" href="mailto:yosiassamallani@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">yosiassamallani@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/yosias123" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/yosias123</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/yosias-samallani-sisniegas-50a040337" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">in/yosias-samallani-sisniegas</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="year"></span> José Yosias Samallani S. — Construido con HTML, CSS y JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/yosias123" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/yosias-samallani-sisniegas-50a040337" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:yosiassamallani@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
